@@ -35,5 +35,15 @@ All code files in this repository are written as **standalone, independent progr
 3. Paste the code into **any IDE that supports C++** (such as VS Code, CLion, Code::Blocks, Dev-C++, or Xcode).
 4. Save the file and hit **Run/Compile**.
 
+### Compile from the terminal
+
+If you have a C++ compiler installed, you can also run an example without an IDE. Open a terminal in the folder containing the chosen file and replace `example.cpp` with its actual filename:
+
+```sh
+g++ -std=c++17 -Wall -Wextra "example.cpp" -o example
+```
+
+Run `./example` on Linux/macOS or `.\\example.exe` in Windows PowerShell. Compile each standalone example separately, rather than combining files with multiple `main()` functions into one executable.
+
 ## 📝 License
 This project is open-source and available under the [MIT License](LICENSE).
